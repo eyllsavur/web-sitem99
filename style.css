@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh; display: flex; flex-direction: column;
+  background: linear-gradient(135deg, #c9b6ff, #ffc2e2, #ffd59e) fixed;
+  color: #1b1a3a; font-family: system-ui, sans-serif; font-size: 1.1rem; line-height: 1.6;
+}
+header { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; padding: 1.2rem 6%; background: #3b30b5; }
+header a { color: #fff; text-decoration: none; }
+.logo { font-weight: 800; font-size: 1.3rem; }
+nav { display: flex; flex-wrap: wrap; gap: .4rem; }
+nav a { padding: .35rem .9rem; border-radius: 99px; }
+nav a[aria-current] { background: #ffd23f; color: #1b1a3a; }
+main { flex: 1; width: 100%; max-width: 1050px; margin: 0 auto; padding: 3.5rem 6%; }
+h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.1; margin-bottom: 1.5rem; }
+.iki, .kartlar { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; align-items: center; }
+article { background: #fff; padding: 1rem; border-radius: 16px; }
+img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 14px; background: #fff; }
+.buton { display: inline-block; margin-top: 1rem; padding: .7rem 1.5rem; background: #3b30b5; color: #fff; border: 0; border-radius: 99px; font: inherit; text-decoration: none; cursor: pointer; }
+label { display: block; margin-bottom: .8rem; }
+input, textarea { width: 100%; padding: .7rem; font: inherit; border: 0; border-radius: 10px; }
+footer { text-align: center; padding: 1.5rem; }
